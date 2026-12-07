@@ -110,7 +110,7 @@ Performance on pathogenic/benign classification:
 
 ## Citation
 
-If you find this work useful, please cite our paper:
+If you find this work useful, please cite our paper and other BioReason works:
 
 ```bibtex
 @misc{fallahpour2025bioreasonincentivizingmultimodalbiological,
@@ -133,6 +133,14 @@ If you find this work useful, please cite our paper:
 	URL = {https://www.biorxiv.org/content/early/2026/03/20/2026.03.19.712954},
 	eprint = {https://www.biorxiv.org/content/early/2026/03/20/2026.03.19.712954.full.pdf},
 	journal = {bioRxiv}
+}
+
+@article{nainani2026biologicalreasoning,
+  author = {Nainani, Jatin and Fallahpour, Adibvafa and Srinivasan, Savitha and Choi, Benedict and Seyed-Ahmadi, Arman and Pearce, Michael and Bigelow, Eric and Idehpour, Parsa and Wilber, Jared and St. John, Peter and St. John, John and Wang, Bo and Jain, Archa and Rvachov, Timur and Goodarzi, Hani and Wang, Nicholas},
+  title = {Building stronger biological reasoning models},
+  journal = {Goodfire Research},
+  year = {2026},
+  url = {https://www.goodfire.com/research/building-stronger-biological-reasoning-models}
 }
 ```
 
